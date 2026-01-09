@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ravinder Nanda Birthday 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENTRY SECTION -->
+    <div id="question" class="center">
+        <h1>🎉 TODAY IS MY BIRTHDAY 🎉</h1>
+        <h2>One honest question 😏</h2>
+
+        <div class="card">
+            <p>Did you wish <strong>Ravinder Nanda</strong> today?</p>
+
+            <button class="yes" onclick="showThankYou()">YES 😇</button>
+            <button class="no" onclick="showDenied()">NO 😬</button>
+        </div>
+    </div>
+
+    <!-- THANK YOU SECTION -->
+    <div id="thankyou" class="center hidden good">
+        <h1>💖 THANK YOU 💖</h1>
+        <h2>You are officially allowed 😌</h2>
+
+        <p class="big">
+            Thanks for wishing me on my birthday!  
+            You are remembered 🫶
+        </p>
+
+        <div class="name">— Ravinder Nanda</div>
+    </div>
+
+    <!-- DENIED SECTION -->
+    <div id="denied" class="center hidden bad">
+        <h1>❌ NO THANK YOU ❌</h1>
+        <h2>You didn’t wish me 😏</h2>
+
+        <p class="big">
+            No wish = No thank you.  
+            Try again next year 🎂
+        </p>
+
+        <div class="name">— Ravinder Nanda</div>
+    </div>
+
+    <script>
+        function showThankYou() {
+            document.getElementById("question").style.display = "none";
+            document.getElementById("thankyou").style.display = "flex";
+        }
+
+        function showDenied() {
+            document.getElementById("question").style.display = "none";
+            document.getElementById("denied").style.display = "flex";
+        }
+    </script>
+
+</body>
+</html>
+Z
